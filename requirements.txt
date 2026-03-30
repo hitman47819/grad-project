@@ -1,0 +1,7 @@
+opencv-python
+numpy
+customtkinter
+Pillow
+ultralytics
+torch
+torchvision
